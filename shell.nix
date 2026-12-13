@@ -5,12 +5,12 @@
 
 let
   smtml = pkgs.ocamlPackages.smtml.overrideAttrs (old: {
-    version = "0.31.0";
+    version = "0.32.0-unstable-ae9fbcd";
     src = pkgs.fetchFromGitHub {
       owner = "formalsec";
       repo = "smtml";
-      rev = "v0.31.0";
-      hash = "sha256-w/mEDIDydZ2xgTsMx/fbA+VxU8OlcAbOUMTogDQa5jo=";
+      rev = "ae9fbcd658295ef00841db1a48ca9141b561a4ed";
+      hash = "sha256-pPTqD8B1xtHYXdDg8ZnjcRgQgaZLkNxRnHYIRNtSTtU=";
     };
     doCheck = false;
   });
